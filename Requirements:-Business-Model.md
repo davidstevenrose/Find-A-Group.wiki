@@ -2,3 +2,4 @@ Refine the requirements here by explaining out UML diagrams starting from the fi
 
 Initial Use Case Diagram <br />
 9/12/2019
+![Initial diagram](https://github.com/davidstevenrose/Find-A-Group/blob/master/Diagrams/Initial_UML.pdf)
