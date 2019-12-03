@@ -1,4 +1,4 @@
-#Class diagrams
+# Class diagrams
 
 Logic artifacts
 ![logic classes](https://github.com/davidstevenrose/Find-A-Group/blob/David/logic%20code.png)
